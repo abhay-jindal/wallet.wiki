@@ -1,4 +1,4 @@
-# 📚 Chapter 1: Introduction and Overview - Database Internals 🚀
+## 📚 Chapter 1: Introduction and Overview - Database Internals 🚀
 
 Welcome to the fascinating world of **Database Internals**! Chapter 1 of *Database Internals* by Alex Petrov lays the foundation for understanding how database management systems (DBMSs) work under the hood. From classifying databases to exploring core concepts like buffering, immutability, and ordering, this chapter is your gateway to mastering database design. Let’s dive in with vivid examples and a sprinkle of fun! 🎉
 
@@ -208,27 +208,3 @@ Uber’s ride-sharing app uses multiple databases:
 
 **Outcome**: Uber ensures low-latency matching, durable payments, and fast analytics! 🚀
 
----
-
-## 📖 Further Reading
-
-- **Books**:
-  - *Designing Data-Intensive Applications* by Martin Kleppmann 📚
-  - *Site Reliability Engineering* by Betsy Beyer et al. 🛠️
-- **Papers**:
-  - “Consistency Tradeoffs in Modern Distributed Database System Design” by Daniel Abadi 📜
-- **Resources**: Check the book’s bibliography for B-Tree and LSM-Tree papers 📝.
-
-**Example**: A Netflix engineer uses these resources to design a recommendation system combining storage and distributed systems knowledge 🎥.
-
----
-
-## 🎉 Wrap-Up
-
-Chapter 1 of *Database Internals* is your ticket to understanding the diverse, exciting world of databases! From classifications to core concepts, you’re now equipped to explore storage engines and distributed systems. Keep these examples in mind as you dive deeper, and happy querying! 🚀
-
-> **Source**: *Database Internals: A Deep Dive into How Distributed Data Systems Work* by Alex Petrov, O’Reilly Media, 2019.
-
----
-
-*Want to dive deeper into a section or add more examples? Let me know!*
